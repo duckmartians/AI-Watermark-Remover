@@ -33,7 +33,7 @@
 |---|---|---|---|
 | 🪟 **Windows 10/11 (64-bit)** - Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | صرف تصاویر · گرافکس کارڈ کی ضرورت نہیں |
 | 🍎 **Apple چپ والا Mac (M1/M2/M3/M4)** - Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | صرف تصاویر |
-| 🍎 **Intel چپ والا Mac** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | صرف تصاویر |
+| 🍎 **Intel چپ والا Mac** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | صرف تصاویر |
 | 🪟 **Windows 10/11 (64-bit) + NVIDIA GPU** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | تصاویر **اور ویڈیو** · Pro ایڈیشن صرف Google Drive پر شائع ہوتا ہے |
 
 > Pro کے لیے CUDA والا **NVIDIA** کارڈ درکار ہے - AMD اور Intel گرافکس سپورٹ نہیں ہوتے۔ اگر آپ کے پاس نہیں ہے تو Lite (صرف تصاویر) استعمال کریں۔

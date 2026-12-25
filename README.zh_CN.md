@@ -33,7 +33,7 @@
 |---|---|---|---|
 | 🪟 **Windows 10/11（64 位）** -- Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | 仅图片 · 无需显卡 |
 | 🍎 **Apple 芯片 Mac（M1/M2/M3/M4）** -- Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | 仅图片 |
-| 🍎 **Intel 芯片 Mac** -- Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | 仅图片 |
+| 🍎 **Intel 芯片 Mac** -- Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | 仅图片 |
 | 🪟 **Windows 10/11（64 位）+ NVIDIA 显卡** -- Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | 图片**和视频** · Pro 版仅在 Google Drive 发布 |
 
 > Pro 版需要支持 CUDA 的 **NVIDIA** 显卡 -- 不支持 AMD 和 Intel 显卡。没有的话请使用 Lite 版（仅图片）。

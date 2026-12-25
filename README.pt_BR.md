@@ -33,7 +33,7 @@ Há duas edições. A **Lite** remove marcas d'água de **imagens** e roda na CP
 |---|---|---|---|
 | 🪟 **Windows 10/11 (64 bits)** - Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Só imagens · não precisa de placa de vídeo |
 | 🍎 **Mac com chip Apple (M1/M2/M3/M4)** - Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Só imagens |
-| 🍎 **Mac com chip Intel** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | Só imagens |
+| 🍎 **Mac com chip Intel** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Só imagens |
 | 🪟 **Windows 10/11 (64 bits) + GPU NVIDIA** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Imagens **e vídeo** · a edição Pro é publicada só no Google Drive |
 
 > A Pro precisa de uma placa **NVIDIA** com CUDA - placas AMD e Intel não são suportadas. Se você não tem uma, use a Lite (só imagens).

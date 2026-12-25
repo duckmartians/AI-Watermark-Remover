@@ -33,7 +33,7 @@ Có hai bản. **Lite** xoá watermark trên **ảnh**, chạy bằng CPU. **Pro
 |---|---|---|---|
 | 🪟 **Windows 10/11 (64-bit)** - Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Chỉ ảnh · không cần card đồ hoạ |
 | 🍎 **Mac chip Apple (M1/M2/M3/M4)** - Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Chỉ ảnh |
-| 🍎 **Mac chip Intel** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | Chỉ ảnh |
+| 🍎 **Mac chip Intel** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Chỉ ảnh |
 | 🪟 **Windows 10/11 (64-bit) + GPU NVIDIA** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Ảnh **và video** · bản Pro chỉ phát hành trên Google Drive |
 
 > Bản Pro cần card **NVIDIA** có CUDA - không hỗ trợ GPU AMD/Intel. Không có card NVIDIA thì dùng bản Lite (chỉ ảnh).

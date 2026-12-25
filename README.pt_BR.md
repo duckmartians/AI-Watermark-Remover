@@ -36,14 +36,14 @@ Há duas edições. A **Lite** remove marcas d'água de **imagens** e roda na CP
 | 🍎 **Mac com chip Intel** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Só imagens |
 | 🪟 **Windows 10/11 (64 bits) + GPU NVIDIA** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Imagens **e vídeo** · a edição Pro é publicada só no Google Drive |
 
-> A Pro precisa de uma placa **NVIDIA** com CUDA - placas AMD e Intel não são suportadas. Se você não tem uma, use a Lite (só imagens).
+> A Pro precisa de uma placa **NVIDIA RTX 3060 ou superior** - placas AMD e Intel não são suportadas. Se você não tem uma, use a Lite (só imagens).
 
 **Requisitos do sistema**
 
 | | |
 |---|---|
 | **Lite (imagens)** | Windows 10/11 64 bits ou macOS 12+ (chip Apple ou Intel) · sem GPU · 4 GB+ de RAM |
-| **Pro (imagens + vídeo)** | Só Windows 10/11 64 bits · GPU NVIDIA com CUDA, mínimo 4 GB de VRAM (6-8 GB recomendados para HD / clipes longos) · 8 GB+ de RAM |
+| **Pro (imagens + vídeo)** | Só Windows 10/11 64 bits · NVIDIA GeForce RTX 3060 ou superior · 8 GB+ de RAM |
 | **CPU** | 64 bits com suporte a AVX2 |
 | **Pré-requisitos (Windows)** | Visual C++ Redistributable 2015-2022 x64; a Pro também precisa de um driver NVIDIA atualizado |
 

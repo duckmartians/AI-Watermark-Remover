@@ -36,14 +36,14 @@
 | 🍎 **Intel चिप वाला Mac** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | सिर्फ़ इमेज |
 | 🪟 **Windows 10/11 (64-bit) + NVIDIA GPU** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | इमेज **और वीडियो** · Pro संस्करण सिर्फ़ Google Drive पर उपलब्ध है |
 
-> Pro के लिए CUDA वाला **NVIDIA** कार्ड चाहिए - AMD और Intel ग्राफ़िक्स समर्थित नहीं हैं। अगर आपके पास नहीं है, तो Lite (सिर्फ़ इमेज) इस्तेमाल करें।
+> Pro के लिए **NVIDIA RTX 3060 या उससे बेहतर** कार्ड चाहिए - AMD और Intel ग्राफ़िक्स समर्थित नहीं हैं। अगर आपके पास नहीं है, तो Lite (सिर्फ़ इमेज) इस्तेमाल करें।
 
 **सिस्टम आवश्यकताएँ**
 
 | | |
 |---|---|
 | **Lite (इमेज)** | Windows 10/11 64-bit या macOS 12+ (Apple या Intel चिप) · GPU ज़रूरी नहीं · 4 GB+ RAM |
-| **Pro (इमेज + वीडियो)** | सिर्फ़ Windows 10/11 64-bit · CUDA वाला NVIDIA GPU, कम से कम 4 GB VRAM (HD / लंबी क्लिप के लिए 6-8 GB सुझाया गया) · 8 GB+ RAM |
+| **Pro (इमेज + वीडियो)** | सिर्फ़ Windows 10/11 64-bit · NVIDIA GeForce RTX 3060 या उससे बेहतर · 8 GB+ RAM |
 | **CPU** | AVX2 सपोर्ट वाला 64-bit |
 | **पहले से ज़रूरी (Windows)** | Visual C++ Redistributable 2015-2022 x64; Pro के लिए नया NVIDIA ड्राइवर भी |
 

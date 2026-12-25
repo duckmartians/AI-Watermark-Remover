@@ -36,14 +36,14 @@
 | 🍎 **Intel 芯片 Mac** -- Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | 仅图片 |
 | 🪟 **Windows 10/11（64 位）+ NVIDIA 显卡** -- Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | 图片**和视频** · Pro 版仅在 Google Drive 发布 |
 
-> Pro 版需要支持 CUDA 的 **NVIDIA** 显卡 -- 不支持 AMD 和 Intel 显卡。没有的话请使用 Lite 版（仅图片）。
+> Pro 版需要 **NVIDIA RTX 3060 或更高**的显卡 -- 不支持 AMD 和 Intel 显卡。没有的话请使用 Lite 版（仅图片）。
 
 **系统要求**
 
 | | |
 |---|---|
 | **Lite（图片）** | Windows 10/11 64 位 或 macOS 12 及以上（Apple 或 Intel 芯片） · 无需 GPU · 4 GB 以上内存 |
-| **Pro（图片 + 视频）** | 仅 Windows 10/11 64 位 · 支持 CUDA 的 NVIDIA GPU，显存至少 4 GB（高清 / 长视频建议 6-8 GB）· 8 GB 以上内存 |
+| **Pro（图片 + 视频）** | 仅 Windows 10/11 64 位 · NVIDIA GeForce RTX 3060 或更高 · 8 GB 以上内存 |
 | **CPU** | 支持 AVX2 的 64 位处理器 |
 | **前置组件（Windows）** | Visual C++ Redistributable 2015-2022 x64；Pro 版还需要较新的 NVIDIA 驱动 |
 

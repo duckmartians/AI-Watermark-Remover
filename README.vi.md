@@ -36,14 +36,14 @@ Có hai bản. **Lite** xoá watermark trên **ảnh**, chạy bằng CPU. **Pro
 | 🍎 **Mac chip Intel** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Chỉ ảnh |
 | 🪟 **Windows 10/11 (64-bit) + GPU NVIDIA** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Ảnh **và video** · bản Pro chỉ phát hành trên Google Drive |
 
-> Bản Pro cần card **NVIDIA** có CUDA - không hỗ trợ GPU AMD/Intel. Không có card NVIDIA thì dùng bản Lite (chỉ ảnh).
+> Bản Pro cần card **NVIDIA RTX 3060 trở lên** - không hỗ trợ GPU AMD/Intel. Không có card NVIDIA thì dùng bản Lite (chỉ ảnh).
 
 **Yêu cầu hệ thống**
 
 | | |
 |---|---|
 | **Lite (ảnh)** | Windows 10/11 64-bit hoặc macOS 12 trở lên (chip Apple hoặc Intel) · không cần GPU · RAM 4 GB trở lên |
-| **Pro (ảnh + video)** | Chỉ Windows 10/11 64-bit · GPU NVIDIA có CUDA, VRAM tối thiểu 4 GB (khuyên 6-8 GB cho video HD / dài) · RAM 8 GB trở lên |
+| **Pro (ảnh + video)** | Chỉ Windows 10/11 64-bit · Card NVIDIA GeForce RTX 3060 trở lên · RAM 8 GB trở lên |
 | **CPU** | 64-bit có hỗ trợ AVX2 |
 | **Cần cài sẵn (Windows)** | Visual C++ Redistributable 2015-2022 x64; bản Pro cần thêm driver NVIDIA mới |
 

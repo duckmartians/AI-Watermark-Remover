@@ -36,14 +36,14 @@ There are two editions. **Lite** removes watermarks from **images** and runs on 
 | 🍎 **Mac with Intel chip** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Images only |
 | 🪟 **Windows 10/11 (64-bit) + NVIDIA GPU** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Images **and video** · the Pro edition is published on Google Drive only |
 
-> Pro needs an **NVIDIA** card with CUDA - AMD and Intel graphics are not supported. If you don't have one, use Lite (images only).
+> Pro needs an **NVIDIA RTX 3060 or better** - AMD and Intel graphics are not supported. If you don't have one, use Lite (images only).
 
 **System requirements**
 
 | | |
 |---|---|
 | **Lite (images)** | Windows 10/11 64-bit or macOS 12+ (Apple or Intel chip) · no GPU needed · 4 GB+ RAM |
-| **Pro (images + video)** | Windows 10/11 64-bit only · NVIDIA GPU with CUDA, 4 GB VRAM minimum (6-8 GB recommended for HD / long clips) · 8 GB+ RAM |
+| **Pro (images + video)** | Windows 10/11 64-bit only · NVIDIA GeForce RTX 3060 or better · 8 GB+ RAM |
 | **CPU** | 64-bit with AVX2 support |
 | **Prerequisites (Windows)** | Visual C++ Redistributable 2015-2022 x64; Pro also needs an up-to-date NVIDIA driver |
 

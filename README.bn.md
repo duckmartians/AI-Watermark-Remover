@@ -36,14 +36,14 @@
 | 🍎 **Intel চিপের Mac** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | শুধু ছবি |
 | 🪟 **Windows 10/11 (64-bit) + NVIDIA GPU** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | ছবি **ও ভিডিও** · Pro সংস্করণ শুধু Google Drive-এ প্রকাশিত হয় |
 
-> Pro-র জন্য CUDA-সমর্থিত **NVIDIA** কার্ড দরকার - AMD ও Intel গ্রাফিক্স সমর্থিত নয়। না থাকলে Lite (শুধু ছবি) ব্যবহার করুন।
+> Pro-র জন্য **NVIDIA RTX 3060 বা তার চেয়ে ভালো** কার্ড দরকার - AMD ও Intel গ্রাফিক্স সমর্থিত নয়। না থাকলে Lite (শুধু ছবি) ব্যবহার করুন।
 
 **সিস্টেমের প্রয়োজনীয়তা**
 
 | | |
 |---|---|
 | **Lite (ছবি)** | Windows 10/11 64-bit বা macOS 12+ (Apple বা Intel চিপ) · GPU লাগে না · 4 GB+ RAM |
-| **Pro (ছবি + ভিডিও)** | শুধু Windows 10/11 64-bit · CUDA-সমর্থিত NVIDIA GPU, অন্তত 4 GB VRAM (HD / দীর্ঘ ক্লিপের জন্য 6-8 GB প্রস্তাবিত) · 8 GB+ RAM |
+| **Pro (ছবি + ভিডিও)** | শুধু Windows 10/11 64-bit · NVIDIA GeForce RTX 3060 বা তার চেয়ে ভালো · 8 GB+ RAM |
 | **CPU** | AVX2 সমর্থিত 64-bit |
 | **আগে থেকে দরকার (Windows)** | Visual C++ Redistributable 2015-2022 x64; Pro-র জন্য হালনাগাদ NVIDIA ড্রাইভারও |
 

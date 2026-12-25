@@ -15,8 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="Download Lite for Windows" src="https://img.shields.io/badge/Download-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="Download Lite for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe"><img alt="Download Lite for Windows" src="https://img.shields.io/badge/Download-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg"><img alt="Download Lite for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg"><img alt="Download Lite for macOS (Intel)" src="https://img.shields.io/badge/Download-macOS%20Intel%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
   <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="Download Pro for Windows (Google Drive)" src="https://img.shields.io/badge/Download-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a>
 </p>
 
@@ -30,8 +31,9 @@ There are two editions. **Lite** removes watermarks from **images** and runs on 
 
 | Your machine | Download | Google Drive | Notes |
 |---|---|---|---|
-| 🪟 **Windows 10/11 (64-bit)** - Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest) (`Windows_AI_Watermark_Remover_Lite_…zip`) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Images only · no graphics card needed |
-| 🍎 **Mac with Apple chip (M1/M2/M3/M4)** - Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest) (`MacOS_AI-Watermark-Remover-Lite-arm64_…dmg`) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Images only · there is no Intel Mac build |
+| 🪟 **Windows 10/11 (64-bit)** - Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Images only · no graphics card needed |
+| 🍎 **Mac with Apple chip (M1/M2/M3/M4)** - Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Images only |
+| 🍎 **Mac with Intel chip** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | Images only |
 | 🪟 **Windows 10/11 (64-bit) + NVIDIA GPU** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Images **and video** · the Pro edition is published on Google Drive only |
 
 > Pro needs an **NVIDIA** card with CUDA - AMD and Intel graphics are not supported. If you don't have one, use Lite (images only).
@@ -40,7 +42,7 @@ There are two editions. **Lite** removes watermarks from **images** and runs on 
 
 | | |
 |---|---|
-| **Lite (images)** | Windows 10/11 64-bit or macOS on Apple Silicon · no GPU needed · 4 GB+ RAM |
+| **Lite (images)** | Windows 10/11 64-bit or macOS 12+ (Apple or Intel chip) · no GPU needed · 4 GB+ RAM |
 | **Pro (images + video)** | Windows 10/11 64-bit only · NVIDIA GPU with CUDA, 4 GB VRAM minimum (6-8 GB recommended for HD / long clips) · 8 GB+ RAM |
 | **CPU** | 64-bit with AVX2 support |
 | **Prerequisites (Windows)** | Visual C++ Redistributable 2015-2022 x64; Pro also needs an up-to-date NVIDIA driver |
@@ -50,9 +52,9 @@ There are two editions. **Lite** removes watermarks from **images** and runs on 
 <details open>
 <summary><b>🪟 On Windows</b></summary>
 
-1. **Lite:** download the `.zip` from Releases and **extract it**. **Pro:** download it from the Google Drive folder.
-2. Run the installer you got (or, if it is a ready-to-run folder, open **`AI Watermark Remover Lite.exe`** / **`AI Watermark Remover Pro.exe`** inside it).
-3. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The app isn't signed with a paid certificate, so it's flagged - it isn't a virus.)*
+1. **Lite:** download `AI-Watermark-Remover-Lite-win.exe` from the table above. **Pro:** download `AI-Watermark-Remover-Pro-win.zip` from the Google Drive folder and **extract it**.
+2. Run the installer.
+3. If **"Windows protected your PC"** (SmartScreen) appears: click **More info** → **Run anyway**. *(The installer is digitally signed by DUCKMARTIANS, but Windows may still warn about a newly released file.)*
 4. The installer asks for admin rights (it installs into Program Files) and can add a Desktop shortcut. Launch the app from the **Start Menu** or the **Desktop**.
 
 Lite and Pro are separate installs - you can keep both on the same PC and uninstall each one on its own.
@@ -97,6 +99,7 @@ Both editions are **free** - no account, no license key, no file limits. The AI 
 - **Video watermark removal (Pro)** - AI processes the video frame by frame, works only on the area around the watermark, puts the result back into the original frame and keeps the original audio. A built-in player lets you scrub through the clip with 100 / 75 / 50 / 25% preview quality.
 - **Save without overwriting** - Save one file and jump to the next, or **Save all** processed files into one folder; **Add _clean** gives new files a suffix (`photo.png` → `photo_clean.png`).
 - **Offline and private** - everything runs on your computer; nothing is uploaded.
+- **Update notice** - when a new version is out, the version button at the top right tells you. Lite downloads and opens the installer for you; Pro opens the Google Drive page. The app only asks GitHub for the latest version number; your files are never sent.
 - **9 interface languages** - English, Tiếng Việt, বাংলা, हिन्दी, Português (BR), Русский, Türkçe, اردو, 简体中文 - switch with the globe icon.
 
 ---
@@ -167,7 +170,7 @@ The temporary folder is cleared every time the app starts - **save your results 
 
 ## Troubleshooting
 
-**Windows blocks it at "Windows protected your PC"** - click **More info → Run anyway**. The app isn't signed with a paid certificate, so it's flagged - it isn't a virus.
+**Windows blocks it at "Windows protected your PC"** - click **More info → Run anyway**. The installer is digitally signed by DUCKMARTIANS, but Windows may still warn about a newly released file.
 
 **macOS says the app is damaged / can't be opened** - it isn't signed by Apple. Right-click → **Open** the first time, or run `xattr -dr com.apple.quarantine "/Applications/AI Watermark Remover Lite.app"`.
 

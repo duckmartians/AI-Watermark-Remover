@@ -15,8 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="下载 Windows Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="下载 macOS（Apple 芯片）Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe"><img alt="下载 Windows Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg"><img alt="下载 macOS（Apple 芯片）Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg"><img alt="下载 macOS（Intel）Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Intel%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
   <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="下载 Windows Pro 版（Google Drive）" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a>
 </p>
 
@@ -30,8 +31,9 @@
 
 | 你的电脑 | 下载 | Google Drive | 说明 |
 |---|---|---|---|
-| 🪟 **Windows 10/11（64 位）** -- Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest)（`Windows_AI_Watermark_Remover_Lite_…zip`） | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | 仅图片 · 无需显卡 |
-| 🍎 **Apple 芯片 Mac（M1/M2/M3/M4）** -- Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest)（`MacOS_AI-Watermark-Remover-Lite-arm64_…dmg`） | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | 仅图片 · 没有 Intel Mac 版本 |
+| 🪟 **Windows 10/11（64 位）** -- Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | 仅图片 · 无需显卡 |
+| 🍎 **Apple 芯片 Mac（M1/M2/M3/M4）** -- Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | 仅图片 |
+| 🍎 **Intel 芯片 Mac** -- Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | 仅图片 |
 | 🪟 **Windows 10/11（64 位）+ NVIDIA 显卡** -- Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | 图片**和视频** · Pro 版仅在 Google Drive 发布 |
 
 > Pro 版需要支持 CUDA 的 **NVIDIA** 显卡 -- 不支持 AMD 和 Intel 显卡。没有的话请使用 Lite 版（仅图片）。
@@ -40,7 +42,7 @@
 
 | | |
 |---|---|
-| **Lite（图片）** | Windows 10/11 64 位或 Apple 芯片的 macOS · 无需 GPU · 4 GB 以上内存 |
+| **Lite（图片）** | Windows 10/11 64 位 或 macOS 12 及以上（Apple 或 Intel 芯片） · 无需 GPU · 4 GB 以上内存 |
 | **Pro（图片 + 视频）** | 仅 Windows 10/11 64 位 · 支持 CUDA 的 NVIDIA GPU，显存至少 4 GB（高清 / 长视频建议 6-8 GB）· 8 GB 以上内存 |
 | **CPU** | 支持 AVX2 的 64 位处理器 |
 | **前置组件（Windows）** | Visual C++ Redistributable 2015-2022 x64；Pro 版还需要较新的 NVIDIA 驱动 |
@@ -50,9 +52,9 @@
 <details open>
 <summary><b>🪟 Windows</b></summary>
 
-1. **Lite：** 从 Releases 下载 `.zip` 并**解压**。**Pro：** 从 Google Drive 文件夹下载。
-2. 运行下载到的安装程序（如果是可直接运行的文件夹，则打开其中的 **`AI Watermark Remover Lite.exe`** / **`AI Watermark Remover Pro.exe`**）。
-3. 如果出现 **"Windows protected your PC"**（SmartScreen）：点击 **More info** → **Run anyway**。*（应用没有付费证书签名，所以会被标记 -- 这不是病毒。）*
+1. **Lite：** 从上表下载 `AI-Watermark-Remover-Lite-win.exe`。**Pro：** 从 Google Drive 文件夹下载 `AI-Watermark-Remover-Pro-win.zip` 并**解压**。
+2. 运行安装程序。
+3. 如果出现 **"Windows protected your PC"**（安装程序已由 DUCKMARTIANS 数字签名，但 Windows 仍可能对新发布的文件发出警告。）*
 4. 安装程序会请求管理员权限（安装到 Program Files），并可创建桌面快捷方式。从**开始菜单**或**桌面**启动应用。
 
 Lite 和 Pro 是两个独立安装 -- 可以同时装在一台电脑上，并分别卸载。
@@ -97,6 +99,7 @@ Lite 和 Pro 是两个独立安装 -- 可以同时装在一台电脑上，并分
 - **视频去水印（Pro）** -- AI 逐帧处理视频，只处理水印周围的区域，把结果放回原始画面，并保留原始音频。内置播放器可拖动预览，预览质量可选 100 / 75 / 50 / 25%。
 - **保存不覆盖原文件** -- 保存一个文件并跳到下一个，或用**全部保存**把已处理的文件存到一个文件夹；**添加 _clean** 会给新文件加后缀（`photo.png` → `photo_clean.png`）。
 - **离线且私密** -- 一切都在你的电脑上运行，不上传任何内容。
+- **更新提醒** -- 有新版本时，右上角的版本按钮会提示。Lite 版会自动下载并打开安装程序；Pro 版会打开 Google Drive 页面。应用只向 GitHub 查询最新版本号，不会发送您的任何文件。
 - **9 种界面语言** -- English、Tiếng Việt、বাংলা、हिन्दी、Português (BR)、Русский、Türkçe、اردو、简体中文 -- 点击地球图标切换。
 
 ---
@@ -167,7 +170,7 @@ Lite 和 Pro 是两个独立安装 -- 可以同时装在一台电脑上，并分
 
 ## 故障排除
 
-**Windows 提示 "Windows protected your PC" 并阻止运行** -- 点击 **More info → Run anyway**。应用没有付费证书签名，所以会被标记 -- 这不是病毒。
+**Windows 提示 "Windows protected your PC" 并阻止运行** -- 点击 **More info → Run anyway**。安装程序已由 DUCKMARTIANS 数字签名，但 Windows 仍可能对新发布的文件发出警告。
 
 **macOS 提示应用已损坏 / 无法打开** -- 应用未经 Apple 签名。第一次请右键 → **打开**，或运行 `xattr -dr com.apple.quarantine "/Applications/AI Watermark Remover Lite.app"`。
 

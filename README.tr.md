@@ -15,8 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="Windows için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="macOS (Apple Silicon) için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe"><img alt="Windows için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg"><img alt="macOS (Apple Silicon) için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg"><img alt="macOS (Intel) için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Intel%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
   <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="Windows için Pro indir (Google Drive)" src="https://img.shields.io/badge/%C4%B0ndir-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a>
 </p>
 
@@ -30,8 +31,9 @@
 
 | Makineniz | İndir | Google Drive | Not |
 |---|---|---|---|
-| 🪟 **Windows 10/11 (64-bit)** - Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest) (`Windows_AI_Watermark_Remover_Lite_…zip`) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Yalnızca görsel · ekran kartı gerekmez |
-| 🍎 **Apple çipli Mac (M1/M2/M3/M4)** - Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest) (`MacOS_AI-Watermark-Remover-Lite-arm64_…dmg`) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Yalnızca görsel · Intel Mac sürümü yok |
+| 🪟 **Windows 10/11 (64-bit)** - Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Yalnızca görsel · ekran kartı gerekmez |
+| 🍎 **Apple çipli Mac (M1/M2/M3/M4)** - Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | Yalnızca görsel |
+| 🍎 **Intel çipli Mac** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | Yalnızca görsel |
 | 🪟 **Windows 10/11 (64-bit) + NVIDIA GPU** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | Görsel **ve video** · Pro sürümü yalnızca Google Drive'da yayınlanır |
 
 > Pro, CUDA destekli bir **NVIDIA** kartı gerektirir - AMD ve Intel ekran kartları desteklenmez. Yoksa Lite'ı kullanın (yalnızca görsel).
@@ -40,7 +42,7 @@
 
 | | |
 |---|---|
-| **Lite (görsel)** | Windows 10/11 64-bit veya Apple Silicon macOS · GPU gerekmez · 4 GB+ RAM |
+| **Lite (görsel)** | Windows 10/11 64-bit veya macOS 12+ (Apple veya Intel çip) · GPU gerekmez · 4 GB+ RAM |
 | **Pro (görsel + video)** | Yalnızca Windows 10/11 64-bit · CUDA destekli NVIDIA GPU, en az 4 GB VRAM (HD / uzun klipler için 6-8 GB önerilir) · 8 GB+ RAM |
 | **CPU** | AVX2 destekli 64-bit |
 | **Ön koşullar (Windows)** | Visual C++ Redistributable 2015-2022 x64; Pro ayrıca güncel bir NVIDIA sürücüsü ister |
@@ -50,9 +52,9 @@
 <details open>
 <summary><b>🪟 Windows'ta</b></summary>
 
-1. **Lite:** Releases'tan `.zip` dosyasını indirip **çıkarın**. **Pro:** Google Drive klasöründen indirin.
-2. İndirdiğiniz kurulum dosyasını çalıştırın (ya da hazır çalışan bir klasörse içindeki **`AI Watermark Remover Lite.exe`** / **`AI Watermark Remover Pro.exe`** dosyasını açın).
-3. **"Windows protected your PC"** (SmartScreen) çıkarsa: **More info** → **Run anyway**'e tıklayın. *(Uygulama ücretli bir sertifikayla imzalanmadığı için işaretlenir - virüs değildir.)*
+1. **Lite:** yukarıdaki tablodan `AI-Watermark-Remover-Lite-win.exe` dosyasını indirin. **Pro:** Google Drive klasöründen `AI-Watermark-Remover-Pro-win.zip` dosyasını indirip **çıkarın**.
+2. Kurulum dosyasını çalıştırın.
+3. **"Windows protected your PC"** (SmartScreen) çıkarsa: **More info** → **Run anyway**'e tıklayın. *(Kurulum dosyası DUCKMARTIANS tarafından dijital olarak imzalanmıştır, ancak Windows yeni yayınlanan bir dosya için yine de uyarabilir.)*
 4. Kurulum yönetici izni ister (Program Files'a kurar) ve masaüstü kısayolu ekleyebilir. Uygulamayı **Başlat Menüsü**'nden veya **Masaüstü**'nden açın.
 
 Lite ve Pro ayrı kurulumlardır - ikisini aynı bilgisayarda tutabilir, her birini ayrı ayrı kaldırabilirsiniz.
@@ -97,6 +99,7 @@ Lite ve Pro ayrı kurulumlardır - ikisini aynı bilgisayarda tutabilir, her bir
 - **Videodan filigran kaldırma (Pro)** - yapay zekâ videoyu kare kare işler, yalnızca filigranın çevresinde çalışır, sonucu orijinal kareye geri koyar ve orijinal sesi korur. Yerleşik oynatıcıyla klibi 100 / 75 / 50 / 25% önizleme kalitesinde gezebilirsiniz.
 - **Üzerine yazmadan kaydetme** - Bir dosyayı kaydedip sonrakine geçin veya işlenmiş tüm dosyaları **Tümünü kaydet** ile tek klasöre yazın; **_clean ekle** yeni dosyalara son ek ekler (`foto.png` → `foto_clean.png`).
 - **Çevrimdışı ve gizli** - her şey bilgisayarınızda çalışır; hiçbir şey yüklenmez.
+- **Güncelleme bildirimi** - yeni bir sürüm çıktığında sağ üstteki sürüm düğmesi haber verir. Lite kurulum dosyasını sizin için indirip açar; Pro, Google Drive sayfasını açar. Uygulama GitHub'a yalnızca en son sürüm numarasını sorar, dosyalarınızı asla göndermez.
 - **9 arayüz dili** - English, Tiếng Việt, বাংলা, हिन्दी, Português (BR), Русский, Türkçe, اردو, 简体中文 - dünya simgesiyle değiştirin.
 
 ---
@@ -167,7 +170,7 @@ Geçici klasör uygulama her açıldığında temizlenir - **uygulamayı kapatma
 
 ## Sorun giderme
 
-**Windows "Windows protected your PC" ile engelliyor** - **More info → Run anyway**'e tıklayın. Uygulama ücretli bir sertifikayla imzalanmadığı için işaretlenir - virüs değildir.
+**Windows "Windows protected your PC" ile engelliyor** - **More info → Run anyway**'e tıklayın. Kurulum dosyası DUCKMARTIANS tarafından dijital olarak imzalanmıştır, ancak Windows yeni yayınlanan bir dosya için yine de uyarabilir.
 
 **macOS uygulamanın hasarlı / açılamadığını söylüyor** - Apple tarafından imzalanmamıştır. İlk seferde sağ tık → **Aç**, ya da `xattr -dr com.apple.quarantine "/Applications/AI Watermark Remover Lite.app"` komutunu çalıştırın.
 

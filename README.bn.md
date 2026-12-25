@@ -15,8 +15,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="Windows-এর জন্য Lite ডাউনলোড করুন" src="https://img.shields.io/badge/Download-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest"><img alt="macOS (Apple Silicon)-এর জন্য Lite ডাউনলোড করুন" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe"><img alt="Windows-এর জন্য Lite ডাউনলোড করুন" src="https://img.shields.io/badge/Download-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg"><img alt="macOS (Apple Silicon)-এর জন্য Lite ডাউনলোড করুন" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
+  <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg"><img alt="macOS (Intel)-এর জন্য Lite ডাউনলোড করুন" src="https://img.shields.io/badge/Download-macOS%20Intel%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
   <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="Windows-এর জন্য Pro ডাউনলোড করুন (Google Drive)" src="https://img.shields.io/badge/Download-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a>
 </p>
 
@@ -30,8 +31,9 @@
 
 | আপনার মেশিন | ডাউনলোড | Google Drive | নোট |
 |---|---|---|---|
-| 🪟 **Windows 10/11 (64-bit)** - Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest) (`Windows_AI_Watermark_Remover_Lite_…zip`) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | শুধু ছবি · গ্রাফিক্স কার্ড লাগে না |
-| 🍎 **Apple চিপের Mac (M1/M2/M3/M4)** - Lite | [Releases](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest) (`MacOS_AI-Watermark-Remover-Lite-arm64_…dmg`) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | শুধু ছবি · Intel Mac-এর জন্য বিল্ড নেই |
+| 🪟 **Windows 10/11 (64-bit)** - Lite | [AI-Watermark-Remover-Lite-win.exe](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe) | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | শুধু ছবি · গ্রাফিক্স কার্ড লাগে না |
+| 🍎 **Apple চিপের Mac (M1/M2/M3/M4)** - Lite | [AI-Watermark-Remover-Lite-arm64.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg) | [macOS](https://drive.google.com/drive/u/0/folders/1xKEA4WndYDrLD1c95MQRX2KhTVB_Op8l) | শুধু ছবি |
+| 🍎 **Intel চিপের Mac** - Lite | [AI-Watermark-Remover-Lite-intel.dmg](https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg) | - | শুধু ছবি |
 | 🪟 **Windows 10/11 (64-bit) + NVIDIA GPU** - Pro | - | [Windows](https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3) | ছবি **ও ভিডিও** · Pro সংস্করণ শুধু Google Drive-এ প্রকাশিত হয় |
 
 > Pro-র জন্য CUDA-সমর্থিত **NVIDIA** কার্ড দরকার - AMD ও Intel গ্রাফিক্স সমর্থিত নয়। না থাকলে Lite (শুধু ছবি) ব্যবহার করুন।
@@ -40,7 +42,7 @@
 
 | | |
 |---|---|
-| **Lite (ছবি)** | Windows 10/11 64-bit বা Apple Silicon-এর macOS · GPU লাগে না · 4 GB+ RAM |
+| **Lite (ছবি)** | Windows 10/11 64-bit বা macOS 12+ (Apple বা Intel চিপ) · GPU লাগে না · 4 GB+ RAM |
 | **Pro (ছবি + ভিডিও)** | শুধু Windows 10/11 64-bit · CUDA-সমর্থিত NVIDIA GPU, অন্তত 4 GB VRAM (HD / দীর্ঘ ক্লিপের জন্য 6-8 GB প্রস্তাবিত) · 8 GB+ RAM |
 | **CPU** | AVX2 সমর্থিত 64-bit |
 | **আগে থেকে দরকার (Windows)** | Visual C++ Redistributable 2015-2022 x64; Pro-র জন্য হালনাগাদ NVIDIA ড্রাইভারও |
@@ -50,9 +52,9 @@
 <details open>
 <summary><b>🪟 Windows-এ</b></summary>
 
-1. **Lite:** Releases থেকে `.zip` ডাউনলোড করে **এক্সট্র্যাক্ট করুন**। **Pro:** Google Drive ফোল্ডার থেকে ডাউনলোড করুন।
-2. পাওয়া ইনস্টলারটি চালান (অথবা যদি সরাসরি চালানোর মতো ফোল্ডার হয়, তার ভেতরের **`AI Watermark Remover Lite.exe`** / **`AI Watermark Remover Pro.exe`** খুলুন)।
-3. **"Windows protected your PC"** (SmartScreen) দেখালে: **More info** → **Run anyway**-তে ক্লিক করুন। *(অ্যাপটি পেইড সার্টিফিকেটে সাইন করা নয়, তাই সতর্কবার্তা আসে - এটি ভাইরাস নয়।)*
+1. **Lite:** ওপরের সারণি থেকে `AI-Watermark-Remover-Lite-win.exe` ডাউনলোড করুন। **Pro:** Google Drive ফোল্ডার থেকে `AI-Watermark-Remover-Pro-win.zip` ডাউনলোড করে **এক্সট্র্যাক্ট করুন**।
+2. ইনস্টলারটি চালান।
+3. **"Windows protected your PC"** (SmartScreen) দেখালে: **More info** → **Run anyway**-তে ক্লিক করুন। *(ইনস্টলারটি DUCKMARTIANS-এর ডিজিটাল স্বাক্ষরযুক্ত, তবে নতুন প্রকাশিত ফাইলে Windows তবুও সতর্ক করতে পারে।)*
 4. ইনস্টলার অ্যাডমিন অনুমতি চায় (Program Files-এ ইনস্টল করে) এবং ডেস্কটপ শর্টকাট বানাতে পারে। **Start Menu** বা **Desktop** থেকে অ্যাপ খুলুন।
 
 Lite ও Pro আলাদা ইনস্টল - দুটোই একই PC-তে রাখতে পারেন এবং প্রতিটি আলাদাভাবে আনইনস্টল করতে পারেন।
@@ -97,6 +99,7 @@ Lite ও Pro আলাদা ইনস্টল - দুটোই একই PC-�
 - **ভিডিও থেকে ওয়াটারমার্ক সরানো (Pro)** - AI ভিডিওটি ফ্রেম ধরে ধরে প্রসেস করে, শুধু ওয়াটারমার্কের আশেপাশের অংশে কাজ করে, ফলাফল মূল ফ্রেমে ফিরিয়ে বসায় এবং মূল অডিও রাখে। বিল্ট-ইন প্লেয়ারে 100 / 75 / 50 / 25% প্রিভিউ মানে ক্লিপ ঘুরে দেখা যায়।
 - **ওভাররাইট ছাড়াই সংরক্ষণ** - একটি ফাইল সংরক্ষণ করে পরেরটিতে যান, অথবা **সব সংরক্ষণ** দিয়ে প্রসেস হওয়া সব ফাইল এক ফোল্ডারে রাখুন; **_clean যোগ করুন** নতুন ফাইলের নামে প্রত্যয় যোগ করে (`photo.png` → `photo_clean.png`)।
 - **অফলাইন ও ব্যক্তিগত** - সবকিছু আপনার কম্পিউটারে চলে; কিছুই আপলোড হয় না।
+- **আপডেটের খবর** - নতুন সংস্করণ এলে ওপরের ডান দিকের সংস্করণ বোতামে জানানো হয়। Lite নিজেই ইনস্টলার ডাউনলোড করে খোলে; Pro Google Drive পাতা খোলে। অ্যাপ শুধু GitHub থেকে সর্বশেষ সংস্করণ নম্বর জেনে নেয়, আপনার কোনো ফাইল পাঠায় না।
 - **৯টি ইন্টারফেস ভাষা** - English, Tiếng Việt, বাংলা, हिन्दी, Português (BR), Русский, Türkçe, اردو, 简体中文 - গ্লোব আইকন দিয়ে বদলান।
 
 ---
@@ -167,7 +170,7 @@ Lite ও Pro আলাদা ইনস্টল - দুটোই একই PC-�
 
 ## সমস্যা সমাধান
 
-**Windows "Windows protected your PC" দেখিয়ে আটকায়** - **More info → Run anyway**-তে ক্লিক করুন। অ্যাপটি পেইড সার্টিফিকেটে সাইন করা নয়, তাই সতর্কবার্তা আসে - এটি ভাইরাস নয়।
+**Windows "Windows protected your PC" দেখিয়ে আটকায়** - **More info → Run anyway**-তে ক্লিক করুন। ইনস্টলারটি DUCKMARTIANS-এর ডিজিটাল স্বাক্ষরযুক্ত, তবে নতুন প্রকাশিত ফাইলে Windows তবুও সতর্ক করতে পারে।
 
 **macOS বলে অ্যাপটি damaged / খোলা যাচ্ছে না** - এটি Apple-এর সাইন করা নয়। প্রথমবার রাইট-ক্লিক → **Open** করুন, অথবা `xattr -dr com.apple.quarantine "/Applications/AI Watermark Remover Lite.app"` চালান।
 

@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe"><img alt="下载 Windows Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="下载 Windows Pro 版（Google Drive）" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="下载 Windows Pro 版（Google Drive）" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a><br>
   <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg"><img alt="下载 macOS（Apple 芯片）Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
   <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg"><img alt="下载 macOS（Intel）Lite 版" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-macOS%20Intel%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>

@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-win.exe"><img alt="Windows için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-Windows%20Lite-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="Windows için Pro indir (Google Drive)" src="https://img.shields.io/badge/%C4%B0ndir-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
+  <a href="https://drive.google.com/drive/u/0/folders/1FwJ8C8Rx-nqpOh5wErXWz-p3LucWNwW3"><img alt="Windows için Pro indir (Google Drive)" src="https://img.shields.io/badge/%C4%B0ndir-Windows%20Pro-76B900?style=for-the-badge&logo=windows&logoColor=white"></a><br>
   <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-arm64.dmg"><img alt="macOS (Apple Silicon) için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Apple%20Silicon%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
   <a href="https://github.com/duckmartians/AI-Watermark-Remover/releases/latest/download/AI-Watermark-Remover-Lite-intel.dmg"><img alt="macOS (Intel) için Lite indir" src="https://img.shields.io/badge/%C4%B0ndir-macOS%20Intel%20Lite-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
